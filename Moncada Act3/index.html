@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📝 Interactive Task Manager</h1>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Enter task..." />
+      <select id="prioritySelect">
+        <option value="low">Low</option>
+        <option value="medium">Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button onclick="addTask()">Add</button>
+      <input type="text" id="searchInput" placeholder="🔍 Search task..." onkeyup="searchTasks()" />
+    </div>
+
+    <div class="task-board">
+      <div class="column">
+        <h3>📌 To Do</h3>
+        <div class="task-list" id="todoTasks"></div>
+      </div>
+      <div class="column">
+        <h3>⚡ In Progress</h3>
+        <div class="task-list" id="inprogressTasks"></div>
+      </div>
+      <div class="column">
+        <h3>✅ Done</h3>
+        <div class="task-list" id="doneTasks"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
